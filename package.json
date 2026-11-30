@@ -1,0 +1,47 @@
+{
+  "name": "cybermysql",
+  "version": "0.1.0",
+  "description": "CyberMP-native MySQL/MariaDB resource with an oxmysql-inspired API",
+  "license": "LGPL-3.0-or-later",
+  "type": "module",
+  "main": "lib/MySQL.js",
+  "types": "lib/MySQL.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/MySQL.d.ts",
+      "import": "./lib/MySQL.js"
+    }
+  },
+  "files": [
+    "build.js",
+    "config.example.json",
+    "dist/server.js",
+    "examples/",
+    "lib/MySQL.d.ts",
+    "lib/MySQL.js",
+    "lib/MySQL.lua",
+    "lib/MySQL.ts",
+    "NOTICE.md",
+    "package.json",
+    "resource.toml",
+    "src/cybermysql/"
+  ],
+  "scripts": {
+    "build": "node build.js && tsc -p lib/tsconfig.json",
+    "prepack": "npm run build",
+    "watch": "esbuild --watch --bundle --platform=node --target=node22 src/cybermysql/index.ts --outfile=dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test tests/cybermysql tests/lib",
+    "test:integration": "bun test --config=bunfig.integration.toml tests/integration"
+  },
+  "dependencies": {
+    "mysql2": "3.24.5"
+  },
+  "devDependencies": {
+    "@cybermp/server-types": "^3.2.8",
+    "@types/bun": "^1.3.14",
+    "@types/node": "^22.19.19",
+    "esbuild": "^0.28.2",
+    "typescript": "^6.0.3"
+  }
+}

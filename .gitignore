@@ -1,0 +1,11 @@
+node_modules/
+dist/
+lib/MySQL.js
+lib/MySQL.d.ts
+lib/MySQL.js.map
+config.json
+.env
+.env.*
+coverage/
+*.tsbuildinfo
+.audit/

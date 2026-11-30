@@ -1,0 +1,20 @@
+{
+  "host": "127.0.0.1",
+  "port": 3306,
+  "user": "cybermysql",
+  "password": "replace-me",
+  "database": "game",
+  "connectionLimit": 10,
+  "queueLimit": 1000,
+  "charset": "utf8mb4",
+  "connectTimeout": 10000,
+  "enableKeepAlive": true,
+  "multipleStatements": false,
+  "timezone": "local",
+  "dateStrings": false,
+  "supportBigNumbers": true,
+  "bigNumberStrings": false,
+  "decimalNumbers": false,
+  "ssl": false,
+  "slowQueryWarningMs": 200
+}
