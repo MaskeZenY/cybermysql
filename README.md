@@ -235,6 +235,10 @@ CYBERMYSQL_TEST_PASSWORD   (optional)
 
 The integration tests create and drop a temporary table. Use a test schema with permission to create and drop tables, then run `npm run test:integration`.
 
+## Contributing
+
+Contributions are welcome. Feel free to open an issue or pull request to report bugs, improve the documentation, add tests, or suggest new features. For larger changes, open an issue first so the approach can be discussed. Keep pull requests focused and include tests for behavior changes.
+
 ## License
 
 This project is licensed under LGPL-3.0-or-later. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for the license and attribution details.
